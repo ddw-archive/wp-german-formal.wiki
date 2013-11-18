@@ -1,4 +1,4 @@
-_The plugin wiki pages here will only be maintained in German language (Deutsch, de_DE)!_
+_The plugin wiki pages here will only be maintained in German language (Deutsch, DE)!_
 
 # Plugin Infos: WP German Formal - WP Deutsch formelle Anrede
 
