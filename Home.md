@@ -10,3 +10,10 @@ Siehe beigelegte README.md (auf deutsch) bzw.: in English the "README-EN.md"
 1. **[Übersetzungsprinzipien](https://github.com/deckerweb/wp-german-formal/wiki/%C3%9Cbersetzungsprinzipien)**
 2. **[Begriffstabelle/ -Vergleich - extern, via Google Docs](https://docs.google.com/spreadsheet/ccc?key=0AsdlEocpfc1CdFRjNzVQRkpYZ2lVRnozbmJXcEpQcmc&usp=sharing)**
 3. **[WordPress Glossar - extern, via Google Docs](https://docs.google.com/spreadsheet/ccc?key=0AsdlEocpfc1CdHdTaEYxdDBTZU4tWEFtOTN0bnZKUlE&usp=sharing)**
+
+### Warum gibt es dieses Projekt & Plugin?
+* Dies ist die formelle Kunden-Sprachdatei von DECKERWEB (David Decker, deckerweb.de)
+* Hier gehostet für automatische Aktualisierungen, so wie sonst über WordPress.org
+* Das Projekt wurde öffentlich gehostet bei GitHub.com, seit November, um auch andere Anwender mittesten zu lassen
+* Öffentlicher Test für weitere Erfahrungen und Verbesserungen an den Sprachdateien
+* In Plugin-Form, für einfachere Handhabung, und um Verwirrung mit der DE-Edition sowie translate.wordpress.org zu vermeiden
