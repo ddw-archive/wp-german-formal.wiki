@@ -14,6 +14,6 @@ Siehe beigelegte README.md (auf deutsch) bzw.: in English the "README-EN.md"
 ### Warum gibt es dieses Projekt & Plugin?
 * Dies ist die formelle Kunden-Sprachdatei von DECKERWEB (David Decker, deckerweb.de)
 * Hier gehostet für automatische Aktualisierungen, so wie sonst über WordPress.org
-* Das Projekt wurde öffentlich gehostet bei GitHub.com, seit November, um auch andere Anwender mittesten zu lassen
+* Das Projekt wurde öffentlich gehostet bei GitHub.com, seit November 2013, um auch andere Anwender mittesten zu lassen
 * Öffentlicher Test für weitere Erfahrungen und Verbesserungen an den Sprachdateien
 * In Plugin-Form, für einfachere Handhabung, und um Verwirrung mit der DE-Edition sowie translate.wordpress.org zu vermeiden
