@@ -9,7 +9,7 @@
  * "Dashboard" ist zu sehr Denglisch, und es ist eben kein "Armaturenbrett", sondern mehr eine Übersicht, ein Wegweiser, um Möglichkeiten zu entdecken usw.
 * **Tag --> Schlagwort**
 * **Tags --> Schlagwörter**
-* Sidebar --> Widgetbereich
+* **Sidebar --> Widgetbereich**
  * statt: "Sidebar"
  * typische Seitenleisten werden immer weniger in der Praxis, viele Themes für WordPress lassen sie bereits konsequent weg. Eine zu konkrete Bezeichnung wie "Sidebar" ist dann nicht mehr sinnvoll, sondern tendenziell verwirrend.
  * "Widgetbereich" dagegen macht präzise deutlich, um was es genau geht, ganz egal, *wo* dieser Bereich positioniert ist.
