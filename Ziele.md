@@ -5,7 +5,7 @@
 * **Unpolitisch + umideologisch.**
  * Kein Herumdoktern am Sprachgeschlecht. Kein Gendergaga.
  * Neutralität wahren wo irgend möglich. Es ist "nur" eine Software-Benutzeroberfläche, kein Ort für Propaganda.
-* Weitestgehend länderübergreifend.
+* **Weitestgehend länderübergreifend.**
  * Wenn der Hauptübersetzer selbst aus Deutschland stammt, schwingen unbewusst oder gar bewusst immer kulturelle Eigenheiten mit. Lässt sich vermutlich nicht 100%-ig vermeiden.
  * Dennoch ist das Ziel allgemeine Verständlichkeit in *allen deutschsprachigen* Benutzergruppen (bzw. Ländern/ Regionen: Deutschland, Österreich, Schweiz, Südtirol, Minderheiten in Belgien und Dänemark; bzw. darüber hinaus weltweit :-) ).
 * **Hilfreich.**
