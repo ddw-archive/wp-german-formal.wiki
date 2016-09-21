@@ -8,5 +8,6 @@
 * Weitestgehend länderübergreifend.
  * Wenn der Hauptübersetzer selbst aus Deutschland stammt, schwingen unbewusst oder gar bewusst immer kulturelle Eigenheiten mit. Lässt sich vermutlich nicht 100%-ig vermeiden.
  * Dennoch ist das Ziel allgemeine Verständlichkeit in *allen deutschsprachigen* Benutzergruppen (bzw. Ländern/ Regionen: Deutschland, Österreich, Schweiz, Südtirol, Minderheiten in Belgien und Dänemark; bzw. darüber hinaus weltweit :-) ).
-* Hilfreich.
- * Wo Hilfe-Texte Platz haben, darf gern ein Hinweis, Link u. Ä. mehr erscheinen, wenn es dem Benutzer Nutzen bringt.
+* **Hilfreich.**
+ * Wo Hilfe-Texte Platz haben (i.d.R. der Hilfe-Tab), darf gern ein Hinweis, Link u. Ä. *mehr* erscheinen, wenn es dem Benutzer Nutzen bringt.
+ * An diesen Stellen gehen wir gern über den Originaltext hinaus und setzen z.B. weiterführende Erklärungen oder Links, die sich z.B. im Geschäftsalltag als hilfreich erwiesen haben u. Ä..
