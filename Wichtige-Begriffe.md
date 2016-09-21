@@ -1,3 +1,4 @@
+Wahllose Auflistung. Wird bei Bedarf entsprechend erweitert. Vorschläge oder Korrekturen sind willkommen.
 * **Featured Image --> Ausgewähltes Bild**
  * statt "Beitragsbild" u. Ä.
  * es muss allgemein sein, und z.B. auch für Produkte, Listings, Portfolios usw. gehen, "Beitragsbild" oder "Artikelbild" ist eine Hilfskonstruktion, zu alledem zu konkret
