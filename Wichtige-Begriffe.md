@@ -13,3 +13,6 @@
  * statt: "Sidebar"
  * typische Seitenleisten werden immer weniger in der Praxis, viele Themes für WordPress lassen sie bereits konsequent weg. Eine zu konkrete Bezeichnung wie "Sidebar" ist dann nicht mehr sinnvoll, sondern tendenziell verwirrend.
  * "Widgetbereich" dagegen macht präzise deutlich, um was es genau geht, ganz egal, *wo* dieser Bereich positioniert ist.
+* **Site --> Website**
+ * Ich verwendete bisher auch dafür "Webseite", ändere das aber um auf "Website", weil es die korrekte Übersetzung ist (Webseite wäre deutsch für "Web page").
+ * Daher auch: "My Sites" --> "Meine Websites"
